@@ -1,0 +1,15 @@
+en:
+  chargenmk2:
+    daily_footprint_title: "Daily Footprint"
+    civilian_life_title: "Civilian Life"
+    background_title: "Background"
+    magical_kit_title: "Magical Kit Summary"
+    ooc_notes_title: "OOC Notes"
+    sheet_title: "Sheet - %{name}"
+    field_set: "%{field} set."
+    field_cleared: "%{field} cleared."
+    too_long: "That is too long. The maximum is %{max} characters."
+    field_too_long: "%{field} is too long. The maximum is %{max} characters."
+    field_required: "You haven't written %{field} yet."
+    not_set: "Not set."
+    locked_after_approval: "Your sheet is locked now that your app has been approved. Ask staff if something needs to change."
