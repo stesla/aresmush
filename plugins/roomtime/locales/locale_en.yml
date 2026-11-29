@@ -1,0 +1,12 @@
+en:
+  roomtime:
+    title: "%xhTime Display - %{room}%xn"
+    ic_status: "IC time display: %{status}"
+    ooc_status: "OOC time display: %{status}"
+    shown: "%xgshown%xn"
+    hidden: "%xrhidden%xn"
+    ic_on: "The IC time display is now %xgON%xn in this room."
+    ic_off: "The IC time display is now %xrOFF%xn in this room."
+    ooc_on: "The OOC time display is now %xgON%xn in this room."
+    ooc_off: "The OOC time display is now %xrOFF%xn in this room."
+    help_hint: "%xh%xxroomtime/ic%xn toggles the IC time; %xh%xxroomtime/ooc%xn toggles the OOC time."
