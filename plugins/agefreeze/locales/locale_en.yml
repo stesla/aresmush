@@ -1,0 +1,5 @@
+en:
+    agefreeze:
+        age_set: "%{name}'s age has been set to %{age}.  Their age is now frozen."
+        age_set_self: "Your age has been set to %{age}.  It will not change."
+        freeze_all_done: "Froze the age of %{count} character(s).  They will no longer age."
