@@ -1,0 +1,44 @@
+en:
+  ic_calendar:
+    invalid_entry: "That is not a valid calendar entry number."
+    invalid_date: "Invalid date. Use the game's date format: %{format}, or a floating date like 'third saturday of march'."
+    invalid_rule: "Invalid floating date. Use something like 'third saturday of march' or 'last friday of october'."
+    invalid_category: "Unknown category '%{category}'. Valid categories: %{categories}."
+    unknown_field: "Unknown field '%{field}'. Valid fields are: name, start, end, description, category, repeat, rule, endrule."
+    invalid_repeat: "Repeat must be 'yes' or 'no'."
+    missing_title: "You must give the entry a name."
+    no_permission: "You don't have permission to manage the IC calendar."
+    entry_required: "A name and a valid start date are required."
+    entry_not_found: "Calendar entry not found."
+
+    entry_created: "Calendar entry %{num} (%{title}) created. Use 'calendar %{num}' to see it."
+    entry_updated: "Calendar entry %{num} updated."
+    entry_deleted: "'%{title}' has been removed from the IC calendar."
+
+    created_notification: "'%{title}' has been added to the IC calendar."
+    updated_notification: "The IC calendar entry '%{title}' has been updated."
+    deleted_notification: "The IC calendar entry '%{title}' has been removed."
+
+    upcoming_title: "IC Calendar 202X - Upcoming"
+    all_title: "IC Calendar 202X - All Entries"
+    no_entries: "There are no calendar entries yet."
+    list_footer: "[*] = In progress. Use 'calendar/all' for everything, or 'calendar <#>' to view an entry."
+
+    dates_title: "Dates:"
+    status_title: "Status:"
+    repeats_title: "Repeats:"
+    recurring_label: "every year"
+    recurring_value: "Every year"
+    recurring_rule: "Every year - %{rule}"
+    recurring_never: "One time"
+    category_title: "Category:"
+    duration_title: "Duration:"
+    added_by_title: "Added By:"
+
+    status_ongoing: "In progress"
+    status_upcoming: "Upcoming"
+    status_past: "Past"
+
+    days:
+      one: "%{count} day"
+      other: "%{count} days"

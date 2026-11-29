@@ -1,0 +1,13 @@
+%lh
+%xh<%= title %>%xn
+
+<% if entries.empty? %>
+<%= t('ic_calendar.no_entries') %>
+<% else %>
+<% entries.each do |entry| %>
+<%= entry_line(entry) %>%xn
+<% end %>
+<% end %>
+
+%xh<%= t('ic_calendar.list_footer') %>%xn
+%lf

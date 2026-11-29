@@ -1,0 +1,14 @@
+%lh
+%xh<%= left("#{num}. #{entry.title}", 45) %>%xn
+
+%xh<%= t('ic_calendar.dates_title') %>%xn <%= entry.date_range_str %>
+%xh<%= t('ic_calendar.repeats_title') %>%xn <%= recurrence_text(entry) %>
+%xh<%= t('ic_calendar.status_title') %>%xn <%= status_text %>
+%xh<%= t('ic_calendar.category_title') %>%xn <%= entry.category_name %>
+%xh<%= t('ic_calendar.duration_title') %>%xn <%= t('ic_calendar.days', :count => entry.duration_days) %>
+%xh<%= t('ic_calendar.added_by_title') %>%xn <%= entry.creator_name %>
+
+<% if !entry.description.blank? %>
+<%= entry.description %>
+<% end %>
+%lf
