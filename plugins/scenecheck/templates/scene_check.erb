@@ -1,0 +1,13 @@
+<%= header %>
+%xh<%= t('scenecheck.title') %>%xn
+<%= t('scenecheck.subtitle', :days => days) %>
+
+%xh<%= t('scenecheck.columns') %>%xn
+<% entries.each do |entry| -%>
+<%= left(name(entry), 24) %> <%= left(last_scene(entry), 20) %> <%= days_since(entry) %>
+<% end -%>
+<% if entries.empty? -%>
+<%= t('scenecheck.none', :days => days) %>
+<% end -%>
+<%= t('scenecheck.total', :count => entries.size) %>
+<%= footer %>

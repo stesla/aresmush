@@ -1,0 +1,10 @@
+en:
+    scenecheck:
+        title: "Scene Activity Report"
+        subtitle: "Characters with no completed scene in the last %{days} days."
+        columns: "Name                     Last Scene           Days"
+        none: "Everyone has completed a scene in the last %{days} days."
+        total: "%{count} character(s) listed. Use 'scenecheck <days>' to check a different period."
+        never: "Never"
+        warn_sent: "Scene activity warning sent to %{count} character(s)."
+        warn_none: "Nobody has been inactive for %{days} days."
