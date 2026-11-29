@@ -1,0 +1,4 @@
+en:
+    activescenes:
+        at_limit: "You are already in %{count} active scenes, which is the maximum allowed (%{max}). Finish or leave a scene before starting or joining another."
+        alts_counted: "Scenes your alternate characters are in count toward this limit."
