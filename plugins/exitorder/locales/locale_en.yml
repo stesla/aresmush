@@ -1,0 +1,12 @@
+en:
+    exitorder:
+        title: "Exit Order - %{room}"
+        footer: "%xhTip:%xn exitorder/up <exit>, exitorder/down <exit>, exitorder/top <exit>, exitorder/bottom <exit>, exitorder/move <exit>=<#>, exitorder/reset."
+        no_exits: "There are no exits here to order."
+        no_room: "You must be in a room to do that."
+        not_an_exit: "There is no exit called '%{name}' here."
+        moved: "%{name} is now exit number %{position}."
+        reset: "Exits will be shown in alphabetical order again."
+        invalid_position: "Choose a position between 1 and %{count}."
+        already_top: "%{name} is already the first exit."
+        already_bottom: "%{name} is already the last exit."
